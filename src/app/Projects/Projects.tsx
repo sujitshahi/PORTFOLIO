@@ -7,7 +7,7 @@ const projectsData = [
   {
     id: 1,
     category: "INTERNSHIP PROJECT | 2026",
-    title: "Kider - Modern Kindergarten Website Redesign & Optimization",
+    title: "Kidergarten-Frontend - Modern Kindergarten Website Redesign & Optimization",
     desc: "A high-fidelity, responsive frontend clone built with a clean code architecture. Features optimized image handling and lazy loading structures, resulting in a 30% page speed performance boost.",
     techStack: ["Next.js", "Tailwind CSS", "Optimization"],
     link: "https://github.com/sujitshahi/INTERN-PROJECT",

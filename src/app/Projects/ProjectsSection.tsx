@@ -6,7 +6,7 @@ import { LazyMotion, domAnimation, m, useReducedMotion } from 'framer-motion'
 const projects = [
   {
     id: 1,
-    title: 'Kider-garden',
+    title: 'Kider-garten',
     tag: 'Front-End',
     year: '2026',
     description:
@@ -23,9 +23,8 @@ const projects = [
     title: 'Gantabya-Mobility',
     tag: 'Front-end',
     year: '2026',
-    description:
-      'A modern, high-performance transit and mobility web platform featuring a sleek, mobile-first user interface with modular design, optimized asset delivery.',
-    stack: ["Next.js", "Tailwind CSS", "Component Libraries"],
+    description: 'A modern, high-performance transit and mobility web platform featuring a sleek, mobile-first user interface with modular design, optimized asset delivery.',
+    stack: ["Next.js", "Tailwind CSS", "Shadcn UI", "Optimization"],
     link: 'https://github.com/sujitshahi/gantabya-mobility',
     linkText: "View on GitHub",
     liveLink: 'https://gantabya-mobility-123.vercel.app',

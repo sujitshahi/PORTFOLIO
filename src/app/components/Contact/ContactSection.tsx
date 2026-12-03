@@ -11,9 +11,9 @@ interface ContactLink {
 export default function ContactSection() {
   const shouldReduceMotion = useReducedMotion()
   const links: ContactLink[] = [
-    { label: 'Email', href: 'https://mail.google.com/mail/?view=cm&fs=1&to=shahisujit9@gmail.com', value: 'shahisujit9@gmail.com' },
+    { label: 'Email',  href: 'https://mail.google.com/mail/?view=cm&fs=1&to=shahisujit9@gmail.com', value: 'shahisujit9@gmail.com' },
     { label: 'GitHub', href: 'https://github.com/sujitshahi', value: 'github.com/sujitshahi' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/sujithshahi/', value: 'linkedin.com/in/sujithshahi' },
+    { label: 'LinkedIn', href: 'https://linkedin.com/in/sujit-shahi-5a6197256/', value: 'linkedin.com/in/sujit-shahi-5a6197256/' },
   ]
 
   return (
@@ -41,6 +41,8 @@ export default function ContactSection() {
             viewport={{ once: true, margin: '-100px' }}
             transition={{ delay: shouldReduceMotion ? 0 : index * 0.2 + 0.2, type: 'spring', stiffness: 70 }}
             href={href}
+            target="_blank"
+            rel="noopener noreferrer"
             className="flex w-full min-w-0 flex-col gap-1 border border-[#1e1e30] p-5 no-underline sm:w-auto sm:min-w-70 sm:px-8"
           >
             <span className="font-mono text-[10px] uppercase tracking-widest text-[#7fffb2]">{label}</span>
