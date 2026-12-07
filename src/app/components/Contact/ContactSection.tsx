@@ -18,7 +18,7 @@ export default function ContactSection() {
 
   return (
     <LazyMotion features={domAnimation}>
-    <section id="contact" className="border-t border-[#1e1e30] bg-[#0a0a12] px-4 py-20 text-center sm:px-8 md:px-12 md:py-30">
+    <section id="contact" className="border-t   border-[#1e1e30] bg-[#0a0a12] px-4 py-20 text-center sm:px-8 md:px-12 md:py-30">
       <div className="mb-6 font-mono text-[11px] uppercase tracking-[0.12em] text-[#7fffb2]">
         Let&apos;s Build Something
       </div>
